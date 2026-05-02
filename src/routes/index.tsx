@@ -62,7 +62,7 @@ function Landing() {
             </div>
 
             {/* Hero image */}
-            <div className="relative hidden lg:flex justify-center items-center">
+            <div className="relative flex justify-center items-center">
               <div className="rounded-3xl overflow-hidden shadow-2xl bg-white/5 ring-1 ring-white/10">
                 <img
                   src="/hero.png"
