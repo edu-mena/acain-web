@@ -20,7 +20,7 @@ function Landing() {
     <div className="min-h-screen bg-background">
       {/* Nav — fundo branco com sombra sutil */}
       <header className="sticky top-0 z-30 bg-white shadow-sm border-b border-gray-100">
-        <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+        <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-1">
           <AcainLogo />
           <div className="flex items-center gap-3">
             <Link to="/auth" className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors">Entrar</Link>
